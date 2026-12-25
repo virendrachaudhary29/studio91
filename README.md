@@ -16,6 +16,21 @@
 
 ---
 
+## Engineering overview
+
+This repository contains the Studio91 studio website, a collaborative React frontend rather than the source code for every product announced on the site.
+
+- **Frontend:** React with Create React App tooling, component-based UI, responsive styles and Framer Motion.
+- **Site features:** campaign gallery, image lightbox, branded visual system and a client-side contact form integration.
+- **Team:** see the [team section](#-team) for the respective frontend/mobile and product/engineering roles.
+- **Product status:** Slow and other future product concepts are presented separately from the deployed studio website.
+
+For technical review, clone this copy of the repository, install dependencies with `npm ci`, and use `npm start`, `npm run build`, or `npm test -- --watchAll=false`. These commands are based on the package scripts and have not been verified in a fresh environment. Contact-form configuration should use the appropriate public configuration and origin restrictions; keep any sensitive service credentials outside source control.
+
+The original project and brand material are credited below. See the existing documentation for the visual identity and project setup.
+
+---
+
 ## ✦ About Studio91
 
 **Studio91** is an independent digital product studio based in **Jaipur, Rajasthan, India** (Est. 2024).
